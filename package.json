@@ -1,0 +1,10 @@
+{
+  "name": "minecraft-bedrock-ai-bot",
+  "version": "1.0.0",
+  "description": "AI player bot for Minecraft Bedrock (World, Server, Realm)",
+  "main": "src/index.js",
+  "type": "module",
+  "dependencies": {
+    "bedrock-protocol": "^3.50.0"
+  }
+}
